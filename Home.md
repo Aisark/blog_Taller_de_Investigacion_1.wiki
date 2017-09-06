@@ -4,5 +4,5 @@
 Villatoro Cruz Maria Concepción  
 ************************************Alumnos:************************************  
 * Aguirre Lira Orlando Manuel  
-* Gonzales Ortega Jose Francisco  
+* Gonzalez Ortega Juan Francisco  
 * Toga Martín Jesús Antonio
